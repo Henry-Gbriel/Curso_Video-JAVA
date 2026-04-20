@@ -1,9 +1,13 @@
 package Segunda_Aula;
 
 //Bibliotecas importadas
-import javax.swing.*;
-import java.awt.*;
-
+import javax.swing.JFrame; // Principal janela do código
+// Componente na página
+import javax.swing.JLabel;
+import javax.swing.JButton;
+import javax.swing.SwingConstants; // Constantes de alinhamento (ex: CENTER, LEFT, RIGHT)
+import java.awt.BorderLayout; // Define layout com regiões (NORTH, SOUTH, EAST, WEST, CENTER)
+import java.awt.FlowLayout;  // Componentes em sequencia
 
 public class MinhaSegundaAula extends  JFrame { // Clase ela herda do JFrame ---> é uma janela
     // Atributos da clase
