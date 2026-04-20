@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Layout principal - empilha componentes verticalmente -->
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Segunda_Aula.Utilizando_JavaFX.ParteDois.LogicController"
+      spacing="10"
+      alignment="CENTER"
+      prefWidth="400"
+      prefHeight="300">
+
+    <!-- Campo de usuário -->
+    <Label text="Usuário:"/>
+    <TextField fx:id="campoUsuario"/>
+
+    <!-- Campo de senha -->
+    <Label text="Senha:"/>
+    <PasswordField fx:id="campoSenha"/>
+
+    <!-- Botão conectado ao Controller -->
+    <Button text="Entrar" onAction="#onEntrarClick"/>
+
+    <!-- Mensagem de sucesso ou erro -->
+    <Label fx:id="mensagem"/>
+
+</VBox>

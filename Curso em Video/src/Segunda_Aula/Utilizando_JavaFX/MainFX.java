@@ -1,4 +1,4 @@
-package Utilizando_JavaFX; // Pasta onde está organizada
+package Segunda_Aula.Utilizando_JavaFX; // Pasta onde está organizada
 
 // Biblioteca importada
 import javafx.application.Application; // Toda aplicação do javafx precisa herda dela
