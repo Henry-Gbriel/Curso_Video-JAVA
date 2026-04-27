@@ -72,9 +72,9 @@ public class DivisaoResto extends  Application {
         layout.add(txtresto, 0, 4);
         layout.add(resto, 1, 4);
 
-        Scene scene = new Scene(layout, 300, 250);
+        Scene scene = new Scene(layout, 300, 250); // Tamanho da página
         stage.setTitle("Divisão e Resto");
-        stage.setScene(scene);
+        stage.setScene(scene); // Abertura da janela
         stage.show();
     }
 
