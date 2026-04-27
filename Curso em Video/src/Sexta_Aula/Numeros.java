@@ -1,0 +1,22 @@
+package Sexta_Aula;
+
+import  java.util.Scanner;
+
+public class Numeros {
+
+    public static void main(String[] args) {
+        int n;
+        int s = 0;
+        String resp;
+        Scanner teclado = new Scanner(System.in);
+
+        do {
+            System.out.print("Digite um numero inteiro");
+            n = teclado.nextInt();
+            s +=n; // s = s + n
+            System.out.print("Quer continuar? [S/N]");
+            resp = teclado.next();
+        }while (resp.equals("S"));
+        System.out.format("A soma de todos os valores é %s", s);
+    }
+}
